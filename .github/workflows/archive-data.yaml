@@ -29,7 +29,16 @@ jobs:
           for agency in nih ahrq nsf cdc epa samhsa; do
             wget -b -a wget-log -O data/"$agency"_disruptions.csv https://data.grant-witness.us/$agency/dl-table.csv
           done
-          
+      
+      - name: Update dates in README
+      # Note: parameter expansion ${agency^^} is bash5 specific and sed -i doesn't work with all versions of sed.
+        run: |
+          for agency in nih ahrq nsf cdc epa samhsa noaa; do
+            updated=$(curl https://data.grantwitness.org/$agency/filters.json | jq -r '.meta.last_updated')
+            sed -i "s/- ${agency^^}: [0-9]\{4\}-[0-9]\{2\}-[0-9]\{2\}/- ${agency^^}: $updated/g" README.md
+          done
+        shell: bash
+
       - name: Get current date
         id: date
         run: echo "DATE=$(date +'%Y-%m-%d')" >> $GITHUB_OUTPUT
@@ -52,7 +61,7 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: Automated data update
-          file_pattern: 'data/* .zenodo.json'
+          file_pattern: 'data/* .zenodo.json README.md'
       - name: Create release
         if: ${{ (github.event_name=='workflow_dispatch' && github.event.inputs.make_release == 'true') || github.event_name=='schedule' }}
         uses: softprops/action-gh-release@v3

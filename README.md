@@ -6,3 +6,12 @@
 
 This repo runs an action weekly to pull the latest grant termination data from grantwitness.org and archive it with Zenodo.
 
+Data most recently updated:
+
+- NIH: 2024-12-04
+- AHRQ: 2026-12-04
+- NSF: 2026-12-04
+- SAMHSA: 2026-12-04
+- EPA: 2026-12-04
+- CDC: 2026-12-04
+- NOAA: 2026-12-04
