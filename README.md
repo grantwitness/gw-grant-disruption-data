@@ -2,6 +2,7 @@
 
 <!-- badges: start -->
 [![archive-data.yaml](https://github.com/grantwitness/gw-data/actions/workflows/archive-data.yaml/badge.svg)](https://github.com/grantwitness/gw-data/actions/workflows/archive-data.yaml)
+[![DOI](https://zenodo.org/badge/github/1346420602.svg)](https://doi.org/10.5281/zenodo.23577372)
 <!-- badges: end -->
 
 This repo runs an action weekly to pull the latest grant termination data from grantwitness.org and archive it with Zenodo.
