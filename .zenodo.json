@@ -62,6 +62,21 @@
       "scheme": "url"
     },
     {
+      "identifier": "https://grantwitness.org/cdc/updates/methodology",
+      "relation": "isDescribedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://grantwitness.org/samhsa/updates/methodology",
+      "relation": "isDescribedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://grantwitness.org/noaa/updates/methodology",
+      "relation": "isDescribedBy",
+      "scheme": "url"
+    },
+    {
       "identifier": "https://archive.grantwitness.org/disruptions/",
       "relation": "isVariantFormOf",
       "scheme": "url"
