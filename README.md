@@ -7,6 +7,8 @@
 
 This repo runs an action weekly to pull the latest grant termination data from grantwitness.org and archive it with Zenodo.
 
+<!-- Edit below with care as it is updated programmatically by archive-data.yaml -->
+
 Data most recently updated:
 
 - NIH: 2026-12-04
